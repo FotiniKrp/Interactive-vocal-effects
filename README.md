@@ -1,10 +1,10 @@
-# 🎵 Vibemix-Studio
+# 🎵 Vibemix
 
-> **An interactive music studio controlled by hand gestures**
+> **An interactive music app controlled by hand gestures**
 
 https://github.com/user-attachments/assets/c7f972bf-4191-4c76-b757-758f19fe3107
 
-Vibemix-Studio combines **real-time hand tracking** with **digital signal processing**, allowing you to use your hands to experiment with effects. Gestures detected through a camera are translated into OSC messages and mapped to audio parameters in a JUCE-based C++ engine.
+Vibemix combines **real-time hand tracking** with **digital signal processing**, allowing you to use your hands to experiment with effects. Gestures detected through a camera are translated into OSC messages and mapped to audio parameters in a JUCE-based C++ engine.
 
 ---
 
@@ -21,7 +21,7 @@ Vibemix-Studio combines **real-time hand tracking** with **digital signal proces
 ### JUCE Audio Engine
 
 - Real-time audio processing written in **C++**
-- DSP effect concepts including delay, pitch shifting, and reverb
+- DSP effect concepts including delay and reverb
 - Thread-safe communication between the OSC/network and audio threads
 
 ### Communication & Web Interface
