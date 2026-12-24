@@ -7,6 +7,27 @@ https://github.com/user-attachments/assets/c7f972bf-4191-4c76-b757-758f19fe3107
 Vibemix combines **real-time hand tracking** with **digital signal processing**, allowing you to use your hands to experiment with effects. Gestures detected through a camera are translated into OSC messages and mapped to audio parameters in a JUCE-based C++ engine. Through an interactive visual interface, users can dynamically customize the relationship between gestures and audio effects, creating their own expressive ways of interacting with sound.
 
 ---
+## System Architecture
+
+Vibemix transforms hand movements into expressive audio interactions through three main components.
+
+```mermaid
+flowchart TD
+    A["Gesture Recognition<br/>Hand Tracking & Gesture Detection"]
+    B["Interactive Mapping<br/>Customizable Gesture-to-Effect Assignments"]
+    C["Audio Processing<br/>Real-Time Sound Manipulation & Effects"]
+    D["Audio Output<br/>Expressive Music Interaction"]
+
+    A --> B
+    B --> C
+    C --> D
+
+    style A fill:#DCEBFA,color:#34445C,stroke:#B8D3EE
+    style B fill:#EADFF5,color:#51415F,stroke:#D3BCE6
+    style C fill:#DDEFE5,color:#365747,stroke:#B9DCC8
+    style D fill:#F8E8D8,color:#66503D,stroke:#EBD2B9
+```
+
 ## Features
 
 ### Real-Time Hand Tracking
@@ -25,38 +46,11 @@ Vibemix combines **real-time hand tracking** with **digital signal processing**,
 - Real-time visual feedback of gesture detection and effect mappings.
 
 ![Vibemix Interface](interface/demo_reverb.png)
-
-### Communication
-- OSC/UDP communication between Python and C++.
-- FastAPI video streaming endpoint for the web application.
-
 ---
 
-## More audio effects to-be implemented
+## Future improvements
+- More audio effects to be implemented!
 
 **Build music with movement. 🎵✨**
-
-
-
-## System Architecture
-
-Vibemix transforms hand movements into expressive audio interactions through three main components.
-
-```mermaid
-flowchart TD
-    A["Gesture Recognition<br/>Hand Tracking & Gesture Detection"]
-    B["Interactive Mapping<br/>Customizable Gesture-to-Effect Assignments"]
-    C["Audio Processing<br/>Real-Time Sound Manipulation & Effects"]
-    D["Audio Output<br/>Expressive Music Interaction"]
-
-    A --> B
-    B --> C
-    C --> D
-
-    style A fill:#2563eb,color:#fff,stroke:#2563eb
-    style B fill:#9333ea,color:#fff,stroke:#9333ea
-    style C fill:#16a34a,color:#fff,stroke:#16a34a
-    style D fill:#475569,color:#fff,stroke:#475569
-```
 
 
