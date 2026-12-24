@@ -7,9 +7,6 @@ https://github.com/user-attachments/assets/c7f972bf-4191-4c76-b757-758f19fe3107
 Vibemix combines **real-time hand tracking** with **digital signal processing**, allowing you to use your hands to experiment with effects. Gestures detected through a camera are translated into OSC messages and mapped to audio parameters in a JUCE-based C++ engine. Through an interactive visual interface, users can dynamically customize the relationship between gestures and audio effects, creating their own expressive ways of interacting with sound.
 
 ---
-
-## Features
-
 ## Features
 
 ### Real-Time Hand Tracking
@@ -22,12 +19,12 @@ Vibemix combines **real-time hand tracking** with **digital signal processing**,
 - Thread-safe communication between OSC/network and audio threads.
 - Gesture-driven audio parameter control.
 
-### Interactive Web Interface
+### Interactive Interface
 - React/TypeScript interface for visualizing detected gestures and available audio effects.
 - Dynamically assign and customize gestures to control different effects and audio parameters.
 - Real-time visual feedback of gesture detection and effect mappings.
 
-![Vibemix Interface](screenshots/demo_reverb.png)
+![Vibemix Interface](interface/demo_reverb.png)
 
 ### Communication
 - OSC/UDP communication between Python and C++.
@@ -36,6 +33,5 @@ Vibemix combines **real-time hand tracking** with **digital signal processing**,
 ---
 
 ## More audio effects to-be implemented
-
 
 **Build music with movement. 🎵✨**
