@@ -1,35 +1,37 @@
 # 🎵 Vibemix
 
-> **An interactive music app controlled by hand gestures**
+> **An interactive music creation app controlled by hand gestures**
 
 https://github.com/user-attachments/assets/c7f972bf-4191-4c76-b757-758f19fe3107
 
-Vibemix combines **real-time hand tracking** with **digital signal processing**, allowing you to use your hands to experiment with effects. Gestures detected through a camera are translated into OSC messages and mapped to audio parameters in a JUCE-based C++ engine.
+Vibemix combines **real-time hand tracking** with **digital signal processing**, allowing you to use your hands to experiment with effects. Gestures detected through a camera are translated into OSC messages and mapped to audio parameters in a JUCE-based C++ engine. Through an interactive visual interface, users can dynamically customize the relationship between gestures and audio effects, creating their own expressive ways of interacting with sound.
 
 ---
 
 ## Features
 
-### Real-Time Hand Tracking
+## Features
 
-- Hand and finger tracking powered by **MediaPipe** 
-- Gesture recognition for pinch gesture, open/closed hand, peace sign etc.
-- Parallel-palm detection for two-hand interaction
-- Continuous hand openness and pinch-value control
-- Live camera preview with annotated landmarks
+### Real-Time Hand Tracking
+- MediaPipe-powered hand and finger tracking with gesture recognition (pinch, open/closed hand, peace sign, etc.).
+- Continuous hand openness and pinch-value tracking.
+- Live camera preview with annotated landmarks.
 
 ### JUCE Audio Engine
+- Real-time C++ audio processing with DSP effects such as delay and reverb.
+- Thread-safe communication between OSC/network and audio threads.
+- Gesture-driven audio parameter control.
 
-- Real-time audio processing written in **C++**
-- DSP effect concepts including delay and reverb
-- Thread-safe communication between the OSC/network and audio threads
+### Interactive Web Interface
+- React/TypeScript interface for visualizing detected gestures and available audio effects.
+- Dynamically assign and customize gestures to control different effects and audio parameters.
+- Real-time visual feedback of gesture detection and effect mappings.
 
-### Communication & Web Interface
+![Vibemix Mapping Interface](path/to/your-screenshot.png)
 
-- OSC/UDP communication between Python and C++
-- FastAPI video streaming endpoint for the web application
-- React/TypeScript frontend integration
-- Real-time gesture visual feedback
+### Communication
+- OSC/UDP communication between Python and C++.
+- FastAPI video streaming endpoint for the web application.
 
 ---
 
