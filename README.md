@@ -37,25 +37,26 @@ Vibemix combines **real-time hand tracking** with **digital signal processing**,
 **Build music with movement. 🎵✨**
 
 
+
 ## System Architecture
 
-Vibemix consists of interconnected components that enable real-time gesture recognition, communication, and audio processing.
+Vibemix transforms hand movements into expressive audio interactions through three main components.
 
 ```mermaid
 flowchart TD
-    A["Camera & MediaPipe<br/>Hand Tracking and Gesture Recognition"]
-    B["Python<br/>Gesture Processing"]
-    C["OSC / UDP<br/>Communication"]
-    D["JUCE C++ Audio Engine<br/>Audio Processing & Effects"]
-    E["React / TypeScript Interface<br/>Dynamic Gesture-to-Effect Mapping"]
-    F["FastAPI<br/>Video Streaming"]
+    A["Gesture Recognition<br/>Hand Tracking & Gesture Detection"]
+    B["Interactive Mapping<br/>Customizable Gesture-to-Effect Assignments"]
+    C["Audio Processing<br/>Real-Time Sound Manipulation & Effects"]
+    D["Audio Output<br/>Expressive Music Interaction"]
 
     A --> B
     B --> C
     C --> D
-    B --> E
-    A --> F
-    F --> E
-    E -.-> B
+
+    style A fill:#2563eb,color:#fff,stroke:#2563eb
+    style B fill:#9333ea,color:#fff,stroke:#9333ea
+    style C fill:#16a34a,color:#fff,stroke:#16a34a
+    style D fill:#475569,color:#fff,stroke:#475569
 ```
+
 
