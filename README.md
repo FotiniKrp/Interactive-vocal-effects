@@ -12,20 +12,32 @@ Vibemix combines **real-time hand tracking** with **digital signal processing**,
 Vibemix transforms hand movements into expressive audio interactions through three main components.
 
 ```mermaid
-flowchart TD
-    A["Gesture Recognition<br/>Hand Tracking & Gesture Detection"]
-    B["Interactive Mapping<br/>Customizable Gesture-to-Effect Assignments"]
-    C["Audio Processing<br/>Real-Time Sound Manipulation & Effects"]
-    D["Audio Output<br/>Expressive Music Interaction"]
+%%{init: {'theme':'base', 'themeVariables': {
+  'background':'#FFFFFF',
+  'primaryTextColor':'#334155',
+  'lineColor':'#94A3B8',
+  'fontFamily':'Arial',
+  'fontSize':'14px'
+}}}%%
+flowchart LR
+    A("Gesture Recognition<br/>Hand Tracking & Detection")
+    B("Interactive Mapping<br/>Customizable Gesture-to-Effect Assignments")
+    C("Audio Processing<br/>Real-Time Sound Effects")
+    D("Audio Output<br/>Expressive Music Interaction")
 
-    A --> B
-    B --> C
-    C --> D
+    A --> B --> C --> D
 
-    style A fill:#DCEBFA,color:#34445C,stroke:#B8D3EE
-    style B fill:#EADFF5,color:#51415F,stroke:#D3BCE6
-    style C fill:#DDEFE5,color:#365747,stroke:#B9DCC8
-    style D fill:#F8E8D8,color:#66503D,stroke:#EBD2B9
+    classDef blue fill:#E8F1FC,stroke:#B8CCE5,color:#34445C,stroke-width:1px
+    classDef purple fill:#F0EAF8,stroke:#D2C2E5,color:#51415F,stroke-width:1px
+    classDef green fill:#E8F3EC,stroke:#BFD8C7,color:#365747,stroke-width:1px
+    classDef peach fill:#FBF0E5,stroke:#E8D0B8,color:#66503D,stroke-width:1px
+
+    class A blue
+    class B purple
+    class C green
+    class D peach
+
+    linkStyle default stroke:#A0AEC0,stroke-width:1.5px
 ```
 
 ## Features
