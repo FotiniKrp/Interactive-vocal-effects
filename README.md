@@ -27,7 +27,7 @@ Vibemix combines **real-time hand tracking** with **digital signal processing**,
 - Dynamically assign and customize gestures to control different effects and audio parameters.
 - Real-time visual feedback of gesture detection and effect mappings.
 
-![Vibemix Mapping Interface](path/to/your-screenshot.png)
+![Vibemix Interface](screenshots/demo_reverb.png)
 
 ### Communication
 - OSC/UDP communication between Python and C++.
