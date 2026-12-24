@@ -13,9 +13,9 @@ Vibemix transforms hand movements into expressive audio interactions through thr
 
 ```mermaid
 %%{init: {'theme':'base', 'themeVariables': {
-  'background':'#FFFFFF',
-  'primaryTextColor':'#334155',
-  'lineColor':'#94A3B8',
+  'background':'#171923',
+  'primaryTextColor':'#E2E8F0',
+  'lineColor':'#8994A8',
   'fontFamily':'Arial',
   'fontSize':'14px'
 }}}%%
@@ -27,17 +27,17 @@ flowchart LR
 
     A --> B --> C --> D
 
-    classDef blue fill:#E8F1FC,stroke:#B8CCE5,color:#34445C,stroke-width:1px
-    classDef purple fill:#F0EAF8,stroke:#D2C2E5,color:#51415F,stroke-width:1px
-    classDef green fill:#E8F3EC,stroke:#BFD8C7,color:#365747,stroke-width:1px
-    classDef peach fill:#FBF0E5,stroke:#E8D0B8,color:#66503D,stroke-width:1px
+    classDef blue fill:#344B68,stroke:#8EADD0,color:#F1F5F9,stroke-width:1px
+    classDef purple fill:#514365,stroke:#B9A2D2,color:#F8F5FC,stroke-width:1px
+    classDef green fill:#36594D,stroke:#9CCBB1,color:#F1F8F3,stroke-width:1px
+    classDef peach fill:#705440,stroke:#D8B797,color:#FFF7ED,stroke-width:1px
 
     class A blue
     class B purple
     class C green
     class D peach
 
-    linkStyle default stroke:#A0AEC0,stroke-width:1.5px
+    linkStyle default stroke:#8994A8,stroke-width:1.5px
 ```
 
 ## Features
